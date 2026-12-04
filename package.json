@@ -1,0 +1,44 @@
+{
+  "name": "@dcwt/semantic-lint",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotcomwastaken/semantic-lint.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "semantic-lint": "./dist/cli.js",
+    "docs-drift": "./dist/docs-drift.js",
+    "review-gate": "./dist/review-gate.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval": "node dist/eval/run.js",
+    "eval:drift": "node dist/eval/drift.js",
+    "eval:gate": "node dist/eval/gate.js",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@dcwt/drift": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.1.0"
+  }
+}
