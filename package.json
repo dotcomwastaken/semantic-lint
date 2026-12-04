@@ -9,14 +9,14 @@
   "type": "module",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "types": "dist/index.d.ts",
+      "default": "dist/index.js"
     }
   },
   "bin": {
-    "semantic-lint": "./dist/cli.js",
-    "docs-drift": "./dist/docs-drift.js",
-    "review-gate": "./dist/review-gate.js"
+    "semantic-lint": "dist/cli.js",
+    "docs-drift": "dist/docs-drift.js",
+    "review-gate": "dist/review-gate.js"
   },
   "files": [
     "dist"
